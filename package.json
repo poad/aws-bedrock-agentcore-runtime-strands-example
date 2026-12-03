@@ -13,20 +13,20 @@
     "lint-fix": "pnpm run -r --parallel --if-present lint-fix"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^26.6.11",
+    "@vitest/coverage-v8": "^5.1.2",
     "@vitest/eslint-plugin": "^1.6.28",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "oxlint-plugin-awscdk": "^1.0.4",
     "tsx": "^4.23.15",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.26.0",
       "onFail": "download"
     },
     "runtime": {
