@@ -17,11 +17,11 @@
     "@dotenvx/dotenvx": "^2.38.2",
     "@types/node": "26.6.12",
     "@vitest/eslint-plugin": "^1.6.28",
-    "aws-cdk": "^2.1150.0",
+    "aws-cdk": "^2.1151.0",
     "oxlint-plugin-awscdk": "^1.0.6",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
 }
